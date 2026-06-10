@@ -1,0 +1,134 @@
+VII-AP
+eee: UNIVERSITY
+QUESTION PAPER
+Name of the Examination: WINTER 2022-2023 — CAT-1
+Course Code: ECE2002 Course Title: Computer Organization and Architecture
+1. Assume data wherever necessary.
+2. Any assumptions made should be clearly stated.
+Ql. Discuss about the various components of a computer system with neat diagram. (10M)
+Q2. = What are Harvard and Von Neumann architectures. Which architecture is generally preferred
+Q3. Inthe following assembly code written for the IAS computer, each word contains either a 40-bit
+constant or two 20-bit (left-L and right-R) instructions. The data contains three 100-word integer
+arrays, A(l), B(I) and C(I), starting at memory locations 101, 201 and 301, respectively. (10M)
+Memory address
+O99 | Constant N, initialized to 99
+LOAD M(200) Transfer A(100) from Memory address 200 to AC
+ADD M(300) Place A(100) + [B(100) from Memory address 300] in AC
+AL STOR M(400) Transfer AC to C(100) at Memory address 40
+SUB M(1) Decrement N in AC by 1
+JUMP + M(6, 20:39) | Test N, if N > 0, jump to 6R to continue
+HALT Halt otherwise
+6R STOR M(0) Update N in Memory address 0
+ADD M(2)
+STOR M(3, 8:19) Modify memory address in 3L
+STOR M(3, 28:39) Modify memory address in 3R
+fer ——_—~| ADD MQ) CT
+STOR M(4, 8:19) Modify memory address in 4L
+JUMPM(3,0:19) fo
+Examine the assembly code and determine what result it produces.
+a4, Using flowchart depict the procedure to perform -9 into 3 using Booth’s Algorithm (10M)
+QS. Perform division of the following numbers using Restoring algorithm as Dividend =17 and Divisor=3.
+(10M)
+
+&, VIT-AP
+UNIVERSITY
+QUESTION PAPER
+Name of the Examination: WINTER 2022-2023 — CAT-1
+
+Course Code: ECE2002 Course Title: Computer Organization and Architecture
+
+1. Assume data wherever necessary.
+2. Any assumptions made should be clearly stated.
+
+Ql. Given that a program has 4 Million instructions with percentages of 40, 30, 30 for ALU related
+(Category I), load/store (Category 12), and branching instructions (Category Is), respectively.
+Compare the performance of two personal computers (PC) using MIPS with processors
+configurations as follows:
+
+PCl:- clock freq: 500 MHz; CPI Ii: 2; CPI Iz: 4; CPI Is: 4.
+PC2:- clock freq: 7OOMHz; CPI Ii: 1; CPI ln: 5; CPI is: 5.
+
+Q2. Represent 300.5625 In the IEEE 32 bit-floating point representation format. Describe the
+
+Q3. Find out quotient and remainder of the division -21/8 by applying signed binary division using :
+
+Q4. Explain the memory format of IAS computer for data representation and instructions. Draw the
+architecture of the IAS Computer and briefly describe the importance of MAR, MBR, PC, and
+
+i
+Page Lof1
+
+VITI-AP
+saz UNIVERSITY
+Apply Knrewledge. Ipreve Life!”
+QUESTION PAPER
+Name of the Examination; CAT (WIN 2022-2023)
+Course Code: ECE2002 Course Title: Computer Organization and Architecture
+1. Assume data wherever necessary.
+2. Any assumptions made should be clearly stated.
+Q1. a) Discuss different functional units of a digital computer system with its block
+b) Justify whether present day computers are the combination of both Harvard and Von-
+Q2. Draw the flow chart and demonstrate the division approach using the non-restoring
+Q3. How to represent the signed integer numbers? Perform arithmetic operation in binary using
+| sign magnitude and 2’s complement representation
+Q4, Use the Booth algorithm to multiply 25(multiplicand) by 15(multiplier), where each number
+Q5. The IAS operates by repetitively performing an instruction cycle, which consists of two
+sub-cycles: a fetch cycle and an execute cycle. On the IAS, describe the tasks
+accomplished during the fetch cycle and execute cycle. (10M)
+Page lof 2
+
+has? VIT-AP
+ez; UNIVERSITY
+QUESTION PAPER
+Name of the Examination: WINTER 2022-2023 — CAT-1
+Course Code; ECE2002 Course Title: Computer Organization and Architecture
+Set number: 5 Date ofExam: [1 0) W2z3 (AN)
+1, Assume data wherever necessary.
+2, Any assumptions made should be clearly stated.
+Ql. What is the distinctlon between computer organization and computer architecture. List and
+briefly define the main structural components of a computer. (10M)
+Q2. Define and explain IAS computer and its memory format. Write an IAS program to compute
+Y=(B+C)/D
+Assume that B, C, and D are stored in memory location 1001, 1002, and 1003 respectively.
+(10M)
+Q3. Explain the IEEE single and double precision standard of floating point representation.
+Convert -14.25D in single and double precision format. (10M)
+Q4. Represent -73 and +65 in twos complement form using eight bits. Perform (+70) + (+80) and
+(-70} + (-80) with binary numbers in twos camplement representation. Use eight bits to
+accommodate each number together with its sign. (10M)
+Q5. Use the Booth algorithm to multiply 25 by 15. Represent each number using 6 bits. (10M)
+P MAPPING
+aq oe
+ee ee ee
+Ze ne ee
+—e toe pe pe Oe
+Page Lofl
+
+aap ) VITI-AP
+meeae: UNIVERSITY
+QUESTION PAPER
+Name of the Examination: WINTER 2022-2023 — CAT-1
+Course Code: ECE2002 Course Title: Computer Organization and Architecture
+1. Assume data wherever necessary.
+2. Any assumptions made should be clearly stated.
+
+Q1. With a suitable diagram explain how the instructions are executed within IAS machine. (10M)
+
+Q2. Convert the following numbers into the floating-point repartition using IEEE 754: 32-bit format.
+
+(10M)
+
+Q3. How to represent the signed integer numbers? Perform arithmetic addition and subtraction using
+2’s compliment with suitable examples. Explain the process of identifying overflow condition
+(15M)
+
+Q4. Draw the flowchart of the restoring algorithm and perform the calculations for 15/5. Discuss each
+step-in detail.
+
+(15M)
+
+OP MAPPING
+PO PEO
+
+1
+2

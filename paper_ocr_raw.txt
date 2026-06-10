@@ -1,0 +1,194 @@
+    VII-AP
+eee: UNIVERSITY
+Apply Knowledge. Improve Life!”
+QUESTION PAPER
+Name of the Examination: WINTER 2022-2023 — CAT-1
+Course Code: ECE2002                              Course Title: Computer Organization and Architecture
+Set number: 2                                         Date ofExam: |)}4-02 2023    ( AN)
+Duration: 90min                                Total Marks: 50         (Q 2)
+Instructions:
+1. Assume data wherever necessary.
+2. Any assumptions made should be clearly stated.
+Ql.      Discuss about the various components of a computer system with neat diagram.              (10M)
+Q2. = What are Harvard and Von Neumann architectures. Which architecture is generally preferred
+among them?                                                                                          (10M)
+Q3. Inthe following assembly code written for the IAS computer, each word contains either a 40-bit
+constant or two 20-bit (left-L and right-R) instructions. The data contains three 100-word integer
+arrays, A(l), B(I) and C(I), starting at memory locations 101, 201 and 301, respectively.          (10M)
+Memory address
+O99 | Constant N, initialized to 99
+1                       1                         Constant, set to 1
+2                       100                      Constant, set to 100
+  LOAD M(200)           Transfer A(100) from Memory address 200 to AC
+  ADD M(300)            Place A(100) + [B(100) from Memory address 300] in AC
+AL                         STOR M(400)             Transfer AC to C(100) at Memory address 40
+4R                     LOAD M(0)             Load N in AC
+  SUB M(1)               Decrement N in AC by 1
+ JUMP + M(6, 20:39) | Test N, if N > 0, jump to 6R to continue
+ HALT                Halt otherwise
+6R                     STOR M(0)             Update N in Memory address 0
+7L                       ADD M(1)               Increment AC by 1
+ ADD M(2)
+  STOR M(3, 8:19)        Modify memory address in 3L
+BR | ADD (2)          PO
+  STOR M(3, 28:39)      Modify memory address in 3R
+fer ——_—~| ADD MQ)    CT
+  STOR M(4, 8:19)        Modify memory address in 4L
+  JUMPM(3,0:19) fo
+Examine the assembly code and determine what result it produces.
+a4,      Using flowchart depict the procedure to perform -9 into 3 using Booth’s Algorithm              (10M)
+QS.      Perform division of the following numbers using Restoring algorithm as Dividend =17 and Divisor=3.
+(10M)
+Page 1 of 2
+
+
+--- PAGE BREAK ---
+
+&, VIT-AP
+  UNIVERSITY
+Apply Knowledge. Improve Lifel*
+QUESTION PAPER
+Name of the Examination: WINTER 2022-2023 — CAT-1
+
+Course Code: ECE2002                     Course Title: Computer Organization and Architecture
+
+Set number:  3                                                          Date ofExam: 15-02 2023   C C2)
+
+Duration: 90 Mins                                                       Total Marks: 50        (AN)
+
+Instructions:
+
+1. Assume data wherever necessary.
+2. Any assumptions made should be clearly stated.
+
+Ql. Given that a program has 4 Million instructions with percentages of 40, 30, 30 for ALU related
+(Category I), load/store (Category 12), and branching instructions (Category Is), respectively.
+Compare the performance of two personal computers (PC) using MIPS with processors
+configurations as follows:
+
+PCl:- clock freq: 500 MHz; CPI Ii: 2; CPI Iz: 4; CPI Is: 4.
+PC2:- clock freq: 7OOMHz; CPI Ii: 1; CPI ln: 5; CPI is: 5.
+(CPI = Clock per instructions)                                                                                       (10M)
+
+Q2.      Represent 300.5625 In the IEEE 32 bit-floating point representation format. Describe the
+each step of conversion.                                                                         (10M)
+
+Q3.      Find out quotient and remainder of the division -21/8 by applying signed binary division using       :
+restoring algorithm.                                                                                            (15M)
+
+Q4. Explain the memory format of IAS computer for data representation and instructions. Draw the
+architecture of the IAS Computer and briefly describe the importance of MAR, MBR, PC, and
+[BR register.                                                                                         (15M)
+
+QP MAPPING
+Module                               PO                 PEO
+          i
+Page Lof1
+
+
+--- PAGE BREAK ---
+
+   VITI-AP
+saz UNIVERSITY
+Apply Knrewledge. Ipreve Life!”
+QUESTION PAPER
+Name of the Examination; CAT (WIN 2022-2023)
+Course Code: ECE2002                   Course Title: Computer Organization and Architecture
+Set: q-                                                                       Date of Exam: |3-O) 03   (6 N)
+Duration: 90 min                                                          Total Marks: 50      ( Ad)
+Instructions:
+1. Assume data wherever necessary.
+2. Any assumptions made should be clearly stated.
+Q1. a) Discuss different functional units of a digital computer system with its block
+diagram.                                                                                                    (5M)
+b) Justify whether present day computers are the combination of both Harvard and Von-
+Neumann concepts or not,                                                                        (5M)
+Q2. Draw the flow chart and demonstrate the division approach using the non-restoring
+algorithm to divide 11 by 3                                                                    (10M)
+Q3. How to represent the signed integer numbers? Perform arithmetic operation in binary using
+|                   sign magnitude and 2’s complement representation
+(i) (+34) + (-15)
+(ii) (-34) - (-15)                                                                              (10M)
+Q4, Use the Booth algorithm to multiply 25(multiplicand) by 15(multiplier), where each number
+is represented by 6 bits.                                        (10M)
+Q5. The IAS operates by repetitively performing an instruction cycle, which consists of two
+sub-cycles: a fetch cycle and an execute cycle. On the IAS, describe the tasks
+accomplished during the fetch cycle and execute cycle.                                      (10M)
+Page lof 2
+
+
+--- PAGE BREAK ---
+
+has?    VIT-AP
+ez; UNIVERSITY
+Apply Knowledge. Improve Lifel .
+QUESTION PAPER
+Name of the Examination: WINTER 2022-2023 — CAT-1
+Course Code; ECE2002                       Course Title: Computer Organization and Architecture
+Set number: 5                      Date ofExam: [1 0) W2z3   (AN)
+Duration: 90 min                            Total Marks: 50                  (61)
+Instructions:            ;
+1, Assume data wherever necessary.
+2, Any assumptions made should be clearly stated.
+Ql. What is the distinctlon between computer organization and computer architecture. List and
+briefly define the main structural components of a computer.                                 (10M)
+Q2.      Define and explain IAS computer and its memory format. Write an IAS program to compute
+the results of the following equation.                                                                                             :
+Y=(B+C)/D
+Assume that B, C, and D are stored in memory location 1001, 1002, and 1003 respectively.
+(10M)
+Q3. Explain the IEEE  single and double precision  standard of floating point  representation.
+Convert -14.25D in single and double precision format.                                        (10M)
+Q4. Represent -73 and +65 in twos complement form using eight bits. Perform (+70) + (+80) and
+(-70} + (-80) with binary numbers in twos camplement representation. Use eight bits to
+accommodate each number together with its sign.                                                  (10M)
+Q5. Use the Booth algorithm to multiply 25 by 15. Represent each number using 6 bits. (10M)
+P MAPPING
+Module                             PO                PEO                                                       |
+aq oe
+ee         ee ee
+        Ze ne ee
+        2        a
+—e toe pe pe Oe
+Page Lofl
+
+
+--- PAGE BREAK ---
+
+aap )   VITI-AP
+meeae: UNIVERSITY
+Apply Knowledge. Improve Life!”
+QUESTION PAPER
+Name of the Examination: WINTER 2022-2023 — CAT-1
+Course Code: ECE2002                     Course Title: Computer Organization and Architecture
+Set number:                                                        Date of Exam: }3 -0)~- 2013   CF)
+Duration: 90 min                                           Total Marks: 50           (A »
+Instructions:
+1. Assume data wherever necessary.
+2. Any assumptions made should be clearly stated.
+
+Q1. With a suitable diagram explain how the instructions are executed within IAS machine. (10M)
+
+Q2. Convert the following numbers into the floating-point repartition using IEEE 754: 32-bit format.
+(a) 2B3AH                                                                                         (b) 16.125
+
+(10M)
+
+Q3. How to represent the signed integer numbers? Perform arithmetic addition and subtraction using
+2’s compliment with suitable examples. Explain the process of identifying overflow condition
+during                                              binary                                              addition?
+(15M)
+
+Q4. Draw the flowchart of the restoring algorithm and perform the calculations for 15/5. Discuss each
+step-in detail.
+
+(15M)
+
+OP MAPPING
+PO           PEO
+Module N                                                              PSO M
+
+   i     i
+         1
+       2
+as [2       1
